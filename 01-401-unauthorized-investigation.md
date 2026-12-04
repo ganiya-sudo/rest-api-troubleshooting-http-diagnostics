@@ -10,7 +10,7 @@ A customer opens a ticket stating their API request is failing with a `401 Unaut
 4. **Check the Response:** The server returns a `401 Unauthorized` with a `WWW-Authenticate: Bearer` header, indicating that the endpoint requires authentication.
 
 **Screenshot Evidence:**
-![401 Unauthorized DevTools]
+
 <img width="479" height="308" alt="image" src="https://github.com/user-attachments/assets/b3fa27bf-cade-4cdf-ae9e-420c0c98f21a" />
 
 ## The TSE Takeaway
