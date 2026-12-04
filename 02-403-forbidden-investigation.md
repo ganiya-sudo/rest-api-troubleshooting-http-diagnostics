@@ -14,6 +14,7 @@ A customer reports that they are successfully authenticated (their token works),
 
 ## The TSE Takeaway
 **What 403 means:** "I know who you are, but you don't have permission to do this." 
+
 **How to resolve for the customer:**
 *   Verify the user's role in the organization (e.g., are they an Admin or a Viewer?).
 *   Check if the specific API key or token has the required scopes enabled.
