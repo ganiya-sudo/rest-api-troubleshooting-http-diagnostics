@@ -15,6 +15,7 @@ A customer opens a ticket stating their API request is failing with a `401 Unaut
 
 ## The TSE Takeaway
 **What 401 means:** "I don't know who you are." The token is missing, expired, or malformed.
+
 **How to resolve for the customer:** 
 *   Check if the `Authorization: Bearer <token>` header is actually being sent.
 *   If using a client library, verify the token hasn't expired.
