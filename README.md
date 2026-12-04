@@ -68,3 +68,8 @@ It covers how to inspect API requests and responses, understand HTTP status code
 ## **Project Scope**
 
 The scenarios use public test APIs and simulated troubleshooting cases. They demonstrate request inspection, HTTP diagnostics, and structured investigation of API behaviour.
+
+## Practical Investigations
+
+*   [Scenario 1: 401 Unauthorized](01-401-unauthorized-investigation.md) - Using DevTools to diagnose missing or invalid bearer tokens.
+*   [Scenario 2: 403 Forbidden](02-403-forbidden-investigation.md) - Troubleshooting role-based permissions and missing scopes.
